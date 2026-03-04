@@ -9,8 +9,8 @@ export default function App() {
     <>
       <main>
         <section>
-          <div id="menu"> ≡</div>
-          <div id="usuario">●</div>
+          <div className="menu"> ≡</div>
+          <div className="usuario">●</div>
           <h1>Easy and quick Learn Language online</h1>
         </section>
         <button>START</button>
